@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Brand Connect inc.</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Brand Connect inc." />
+    <link rel="icon" href="logo-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js" defer></script>
+    <script src="contact-submit.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">.</a>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="nav-container">
+        <!-- LEFT: logo group -->
+        <div class="nav-left">
+          <div class="logo" aria-hidden="false">
+            <img src="logo-full.png" alt="Brand Connect" class="logo-full" />
+          </div>
+        </div>
+
+        <!-- RIGHT: controls and menu -->
+        <div class="nav-right">
+          <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul id="primary-navigation" class="nav-menu" role="menubar" aria-hidden="true">
+            <li role="none"><a role="menuitem" href="#home">Home</a></li>
+            <li role="none"><a role="menuitem" href="#about">About</a></li>
+            <li role="none"><a role="menuitem" href="#services">Services</a></li>
+            <li role="none"><a role="menuitem" href="#values">Values</a></li>
+            <li role="none"><a role="menuitem" href="#team">Team</a></li>
+            <li role="none"><a role="menuitem" href="#why">Why Us</a></li>
+            <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mobile-nav-backdrop" data-backdrop></div>
+    </nav>
+
+    <main id="main">
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-background" aria-hidden="true"></div>
+        <div class="hero-vfx" aria-hidden="true"></div>
+
+        <div class="hero-content container">
+          <div class="hero-brand">
+            <img src="logo-icon.png" alt="" class="hero-icon" aria-hidden="true">
+            <div class="hero-wordmark" aria-hidden="true">
+              <span class="brand-red">Brand</span>
+              <span class="brand-black">Connect</span>
+              <span class="brand-red">inc.</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">Connecting Creativity with Strategy and Experience.</h1>
+          <p class="hero-tagline">We design bold brand experiences, taking your brand from zero to one.</p>
+
+          <div class="hero-ctas">
+            <a class="cta primary" href="#services">Our Services</a>
+            <a class="cta ghost" href="#contact-form">Work with us</a>
+          </div>
+        </div>
+      </section>
+        
+      <!-- ABOUT -->
+      <section id="about" class="about">
+        <div class="container">
+          <div class="about-content fade-in">
+            <div class="about-icon" aria-hidden="true">
+              <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="25" cy="25" r="20" stroke="#FF0000" stroke-width="2"/>
+                <circle cx="55" cy="55" r="20" stroke="#FF0000" stroke-width="2"/>
+                <line x1="40" y1="30" x2="50" y2="50" stroke="#FF0000" stroke-width="2"/>
+              </svg>
+            </div>
+            <h2>Who We Are</h2>
+            <p>Brand Connect Inc is a forward-thinking 
+creative agency that bridges the gap 
+between businesses and their audiences 
+through strategic marketing, impactful 
+design, and meaningful storytelling.
+ We specialize in helping startups and 
+businesses build strong, lasting brands that 
+drive visibility, engagement, and growth.
+ Our approach combines strategy, creativity, 
+and digital innovation to transform ideas 
+into brands that inspire trust and action
+</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES (REDONE) -->
+      <section id="services" class="services">
+        <div class="container">
+          <h2 class="section-title fade-in">What We Do</h2>
+          <p class="section-sub fade-in">Services tailored to grow your brand at every stage — from awareness to conversion and retention.</p>
+
+          <div class="services-grid services-grid--detailed">
+            <article class="service-block fade-in" tabindex="0" aria-labelledby="svc-digital-title">
+              <div class="service-head">
+                <h3 id="svc-digital-title">Digital Marketing</h3>
+                <p class="service-tag">Data-driven campaigns & growth</p>
+              </div>
+              <ul class="service-list">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Social Media Management</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Social Ads (LinkedIn, Meta, Instagram)</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> SEO & Online Visibility</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Email Marketing</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Analytics & Growth Optimization</li>
+              </ul>
+            </article>
+
+            <article class="service-block fade-in" tabindex="0" aria-labelledby="svc-web-title">
+              <div class="service-head">
+                <h3 id="svc-web-title">Website Development</h3>
+                <p class="service-tag">Responsive, secure and conversion-focused</p>
+              </div>
+              <ul class="service-list">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Responsive Web Design</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Mobile App Development</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> E-commerce Development</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> SEO-Friendly Websites</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Website Maintenance & Security</li>
+              </ul>
+            </article>
+
+            <article class="service-block fade-in" tabindex="0" aria-labelledby="svc-ads-title">
+              <div class="service-head">
+                <h3 id="svc-ads-title">Advertising & Creative Services</h3>
+                <p class="service-tag">Campaigns that move people</p>
+              </div>
+              <ul class="service-list">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Campaign Development</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Advertising Strategy</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Content Creation</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Brand Activation</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Brand Videos & Ad Campaigns</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Motion Graphics & Animations</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Product & Corporate Shoots</li>
+              </ul>
+            </article>
+
+            <article class="service-block fade-in" tabindex="0" aria-labelledby="svc-brand-title">
+              <div class="service-head">
+                <h3 id="svc-brand-title">Branding & Design</h3>
+                <p class="service-tag">Identity, systems and visual language</p>
+              </div>
+              <ul class="service-list">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Logo Design</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Brand Identity & Style Guides</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Corporate & Product Branding</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Concept Art & Graphic Design</li>
+              </ul>
+            </article>
+
+            <article class="service-block fade-in" tabindex="0" aria-labelledby="svc-training-title">
+              <div class="service-head">
+                <h3 id="svc-training-title">Training & Consultancy</h3>
+                <p class="service-tag">Upskill teams and strategic guidance</p>
+              </div>
+              <ul class="service-list">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Training Workshops</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Brand Strategy Consultancy</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Creative Process Coaching</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Ongoing Support & Reviews</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEAM (kept as before) -->
+      <section id="team" class="team">
+        <div class="container">
+          <h2 class="section-title fade-in">Meet the Team</h2>
+          <p class="team-intro fade-in">Our leadership blends strategy, creative direction and growth expertise — guiding Brand Connect to deliver high-impact results.</p>
+
+          <div class="team-grid">
+            <article class="team-card fade-in" tabindex="0" aria-labelledby="anas-name">
+              <div class="team-photo" aria-hidden="true">
+                <img src="team-anas.PNG" alt="Anas Abdulkadir Isah, Chief Executive Officer">
+              </div>
+              <div class="team-info">
+                <h3 id="anas-name">Anas Abdulkadir Isah</h3>
+                <p class="team-role">Chief Executive Officer</p>
+                <p class="team-bio">Anas leads Brand Connect with a strategic vision and years of experience in brand building and growth.</p>
+              </div>
+            </article>
+
+            <article class="team-card fade-in" tabindex="0" aria-labelledby="abdulsalam-name">
+              <div class="team-photo" aria-hidden="true">
+                <img src="team-abdulsalam.jpeg" alt="Abdulsalam Bashir Atiku, Chief Operating Officer">
+              </div>
+              <div class="team-info">
+                <h3 id="abdulsalam-name">Abdulsalam Bashir Atiku</h3>
+                <p class="team-role">Chief Operating Officer</p>
+                <p class="team-bio">Abdulsalam oversees operations and delivery, ensuring projects run smoothly and teams are empowered to execute exceptional work on schedule.</p>
+              </div>
+            </article>
+
+            <article class="team-card fade-in" tabindex="0" aria-labelledby="aliyu-name">
+              <div class="team-photo" aria-hidden="true">
+                <img src="team-aliyu.png" alt="Aliyu Ibrahim Kabir, Chief Creative Officer">
+              </div>
+              <div class="team-info">
+                <h3 id="aliyu-name">Aliyu Ibrahim Kabir</h3>
+                <p class="team-role">Chief Creative Officer</p>
+                <p class="team-bio">Aliyu leads our creative direction — shaping visual identities and campaign concepts that are bold, refined and strategically grounded.</p>
+              </div>
+            </article>
+
+            <article class="team-card fade-in" tabindex="0" aria-labelledby="abubakar-cmo-name">
+              <div class="team-photo" aria-hidden="true">
+                <img src="team-abubakar-cmo.jpeg" alt="Abubakar Ahmed Karfi, Chief Marketing Officer">
+              </div>
+              <div class="team-info">
+                <h3 id="abubakar-cmo-name">Abubakar Ahmed Karfi</h3>
+                <p class="team-role">Chief Marketing Officer</p>
+                <p class="team-bio">Abubakar drives our marketing strategy — blending data and storytelling to position brands for growth across channels.</p>
+              </div>
+            </article>
+
+            <article class="team-card fade-in" tabindex="0" aria-labelledby="abubakar-advisor-name">
+              <div class="team-photo" aria-hidden="true">
+                <img src="team-abubakar-advisor.png" alt="Abubakar Nasir, Advisor">
+              </div>
+              <div class="team-info">
+                <h3 id="abubakar-advisor-name">Abubakar Nasir</h3>
+                <p class="team-role">Advisor</p>
+                <p class="team-bio">Abubakar brings deep industry insight and mentorship, advising on strategic partnerships and long-term positioning.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CORE VALUES (kept) -->
+      <section id="values" class="values">
+        <div class="container">
+          <h2 class="section-title fade-in">Core Values</h2>
+          <p class="team-intro fade-in">Our values guide every project, decision and relationship at Brand Connect.</p>
+          <div class="values-divider" aria-hidden="true"></div>
+          <div class="values-grid">
+            <div class="value-card fade-in" tabindex="0">
+              <div class="value-icon value-icon-dark" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 15v4a1 1 0 0 1-1 1h-4"/><path d="M3 9v-1a2 2 0 0 1 2-2h3"/><path d="M14 7l7 7"/><path d="M10 14l4-4"/></svg>
+              </div>
+              <h3>Integrity</h3>
+              <p>We build with honesty, transparency, and trust — always prioritizing long-term value.</p>
+            </div>
+            <div class="value-card fade-in" tabindex="0">
+              <div class="value-icon value-icon-light" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18h6"/><path d="M10 11a2 2 0 1 1 4 0"/><path d="M12 3v2"/></svg>
+              </div>
+              <h3>Creativity</h3>
+              <p>We craft innovative ideas and elegant execution that drive impact and attention.</p>
+            </div>
+            <div class="value-card fade-in" tabindex="0">
+              <div class="value-icon value-icon-dark" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <h3>Collaboration</h3>
+              <p>We believe teamwork amplifies results — across disciplines and with our clients.</p>
+            </div>
+            <div class="value-card fade-in" tabindex="0">
+              <div class="value-icon value-icon-light" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.2 4.5L19 8l-3.6 3.1L16 18l-4-2.4L8 18l1.6-6.9L6 8l4.8-.5L12 2z"/></svg>
+              </div>
+              <h3>Excellence</h3>
+              <p>We set high standards and deliver craft, thought and measurable impact every time.</p>
+            </div>
+            <div class="value-card fade-in" tabindex="0">
+              <div class="value-icon value-icon-dark" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 21v-6"/></svg>
+              </div>
+              <h3>Growth</h3>
+              <p>We help brands evolve and achieve sustainable success through strategy and creativity.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY US -->
+      <section id="why" class="why-choose">
+        <div class="container">
+          <div class="why-grid fade-in">
+            <div class="why-left">
+                 <h2 class="why-title">WHY US?.</h2>
+              <h3 class="why-title">Because we don’t just design — we connect.</h3>
+              <p class="why-sub">
+                We focus on understanding your brand, your customers, and your goals, then create tailored strategies that deliver visible, measurable results.
+                Every project we take on is powered by passion, purpose, and precision.
+              </p>
+            </div>
+
+            <div class="why-right">
+              <ul class="why-points">
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Strategic thinking rooted in metrics</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Hands-on execution and end-to-end delivery</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Cross-disciplinary team of strategists and creators</li>
+                <li><img class="logo-bullet" src="logo-icon.png" alt="" aria-hidden="true"> Long-term partnerships and measurable growth</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+     <form id=`"contact-form" class="contact-form fade-in" action="https://formspree.io/f/mzzybnkk" method="POST" novalidate>
+  <div class="form-group">
+    <input type="text" id="name" name="name" placeholder="Your Name" required aria-required="true">
+  </div>
+  <div class="form-group">
+    <input type="email" id="email" name="email" placeholder="Your Email" required aria-required="true">
+  </div>
+  <div class="form-group">
+    <textarea id="message" name="message" rows="5" placeholder="Your Message" required aria-required="true"></textarea>
+  </div>
+  <button type="submit" class="submit-button">Send Message</button>
+  <div id="form-feedback" aria-live="polite" class="form-feedback" hidden></div>
+</form>
+
+<!-- include the JS file (after script.js) 
+<script src="contact-submit.js" defer></script>-->
+          
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="social-links fade-in">
+  <a href="https://www.linkedin.com/in/brandconnectinc" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+  <a href="https://www.instagram.com/brandconnect.inc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+  <a href="mailto:info.brandconnectinc@gmail.com" aria-label="Email">Email</a>
+</div>
+        <p>&copy; Brand Connect <span id="footer-year">2025</span>. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
